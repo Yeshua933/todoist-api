@@ -1,0 +1,37 @@
+{
+  "name": "todoist-api",
+  "version": "1.0.0",
+  "description": "Personal Todoist Project Tracker with voice commands",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "voice": "node dist/voice-entry.js",
+    "voice-dev": "ts-node src/voice-commands.ts"
+  },
+  "keywords": [
+    "todoist",
+    "cli",
+    "voice",
+    "gemini",
+    "productivity"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/speech": "^7.2.0",
+    "@google/generative-ai": "^0.2.1",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "node-microphone": "^0.1.0",
+    "node-record-lpcm16": "^1.0.1",
+    "speaker": "^0.5.5",
+    "wav": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}

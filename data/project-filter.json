@@ -1,0 +1,39 @@
+{
+  "hiddenProjects": [
+    "Christmas",
+    "Valenties/ Anniversaries",
+    "Thanksgiving",
+    "Meal Planning"
+  ],
+  "seasonalProjects": [
+    "Christmas",
+    "Valenties/ Anniversaries",
+    "Thanksgiving"
+  ],
+  "activeProjects": [],
+  "projectIdMappings": {
+    "Cleaning": "2245504994",
+    "Recurrent": "2248587540",
+    "Family/Haleigh/Isa/Friends": "940522422",
+    "Meal Planning": "2338994121",
+    "Robbins home": "2342544769",
+    "Isa hwk": "2349063133",
+    "Work": "2177125892",
+    "Inbox": "940522421",
+    "Outdoor Paver": "2243697557",
+    "Someday": "2248784858",
+    "Valenties/ Anniversaries": "2305616639",
+    "Church": "2305712967",
+    "Vehicle Maintainance": "2306316724",
+    "Aeroflow": "2305616738",
+    "Create Pool Project Web application": "2249524351",
+    "Christmas": "2304240344",
+    "Thanksgiving": "2304242800",
+    "Tangelo home": "2338996737"
+  },
+  "hiddenProjectIds": [
+    "2304240344",
+    "2304242800",
+    "2305616639"
+  ]
+}

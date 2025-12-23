@@ -1,0 +1,1623 @@
+{
+  "lastUpdated": "2025-07-28T21:35:25.546Z",
+  "totalTasks": 182,
+  "overdueTasks": 66,
+  "completedTasks": 0,
+  "taskHistory": [
+    {
+      "id": "4907657229",
+      "content": "Wipe the trashcan",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-08-13",
+      "status": "pending"
+    },
+    {
+      "id": "4276842575",
+      "content": "Go over Mail",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-06-20",
+      "status": "pending"
+    },
+    {
+      "id": "4427115407",
+      "content": "CAll my friends and family.",
+      "project": "940522422",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349806121",
+      "content": "[Baked tilapia with lemon & caper sauce](https://www.tasteofhome.com/recipes/baked-tilapia/) (20 min)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8717521072",
+      "content": "Clean up mold on AC",
+      "project": "2342544769",
+      "priority": 4,
+      "dueDate": "2025-01-23",
+      "status": "pending"
+    },
+    {
+      "id": "8757220924",
+      "content": "Test Mold",
+      "project": "2342544769",
+      "priority": 4,
+      "status": "overdue"
+    },
+    {
+      "id": "9178190799",
+      "content": "Commands",
+      "project": "2177125892",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "4265729428",
+      "content": "Clean House AC filters",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-08-01",
+      "status": "pending"
+    },
+    {
+      "id": "4348672695",
+      "content": "Clean kitchen cabinets",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-07-30",
+      "status": "pending"
+    },
+    {
+      "id": "4998468858",
+      "content": "Dust ceilings and blinds",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-07-18",
+      "status": "pending"
+    },
+    {
+      "id": "4334380095",
+      "content": "Mow the lawn",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-08-05",
+      "status": "pending"
+    },
+    {
+      "id": "4347206381",
+      "content": "Clean baseboards and doors",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-08-18",
+      "status": "pending"
+    },
+    {
+      "id": "4250402632",
+      "content": "Stretch for 5 -10 mins",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-07-28",
+      "status": "pending"
+    },
+    {
+      "id": "4317201691",
+      "content": "Renew car registration",
+      "project": "2248587540",
+      "priority": 3,
+      "dueDate": "2026-04-12",
+      "status": "pending"
+    },
+    {
+      "id": "5042087780",
+      "content": "Cut back yard.",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-10-07",
+      "status": "pending"
+    },
+    {
+      "id": "4159180592",
+      "content": "Start paver project",
+      "project": "2243697557",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "4354094090",
+      "content": "Fix playstation",
+      "project": "2248784858",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "4348679392",
+      "content": "Look into fun activities",
+      "project": "940522422",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "6247237287",
+      "content": "Get 5g water jugs from walmart",
+      "project": "2248587540",
+      "priority": 3,
+      "dueDate": "2025-08-20",
+      "status": "pending"
+    },
+    {
+      "id": "6509606155",
+      "content": "Valentines day",
+      "project": "2305616639",
+      "priority": 1,
+      "dueDate": "2026-02-14",
+      "status": "pending"
+    },
+    {
+      "id": "4212979470",
+      "content": "Service Church",
+      "project": "2305712967",
+      "priority": 1,
+      "dueDate": "2025-08-03",
+      "status": "pending"
+    },
+    {
+      "id": "6509581073",
+      "content": "Birthdays",
+      "project": "940522422",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "6509581970",
+      "content": "Yadira",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-01-14",
+      "status": "pending"
+    },
+    {
+      "id": "6509582581",
+      "content": "Haleigh",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-07-03",
+      "status": "pending"
+    },
+    {
+      "id": "6509600970",
+      "content": "Isabella",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-03-02",
+      "status": "pending"
+    },
+    {
+      "id": "6510057177",
+      "content": "Brandon",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-11-14",
+      "status": "pending"
+    },
+    {
+      "id": "6510060749",
+      "content": "Sophia Pina",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-10-07",
+      "status": "pending"
+    },
+    {
+      "id": "6510063696",
+      "content": "Paola Pina",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-01-17",
+      "status": "pending"
+    },
+    {
+      "id": "6510073700",
+      "content": "Sebastians bday",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-09-27",
+      "status": "pending"
+    },
+    {
+      "id": "6885021881",
+      "content": "Kylees bday",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-05-18",
+      "status": "pending"
+    },
+    {
+      "id": "6885022627",
+      "content": "Mother in law & Zach's bday",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-05-27",
+      "status": "pending"
+    },
+    {
+      "id": "6885023153",
+      "content": "Hayden's bday",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-05-14",
+      "status": "pending"
+    },
+    {
+      "id": "6537764868",
+      "content": "Urls",
+      "project": "2306316724",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "7379519880",
+      "content": "Investigate all the endpoints",
+      "project": "2305616738",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349806117",
+      "content": "🔁 Clean the fridge – take stock of what you still have & throw out anything that’s gone bad during the week",
+      "project": "2338994121",
+      "priority": 1,
+      "dueDate": "2025-06-21",
+      "status": "pending"
+    },
+    {
+      "id": "8349823104",
+      "content": "Enfrijoladas",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823111",
+      "content": "Ingredients",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823219",
+      "content": "Ham or egg",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823223",
+      "content": "Beans & chipotle",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823112",
+      "content": "[Enfrijoladas \\[Video\\] en 2020 | Recetas de comida, Recetas de comidas ricas, Recetas de comida saludable](https://www.pinterest.co.uk/pin/17099673575889104/)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823229",
+      "content": "[Enfrijoladas con Chipotle \\[Video\\] | Receta \\[Video\\] | Kiwilimon recetas comida, Recetas fáciles de comida, Enfrijoladas](https://www.pinterest.co.uk/pin/264727284332970144/)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8506257312",
+      "content": "pool enclosure quotes",
+      "project": "2342544769",
+      "priority": 3,
+      "status": "overdue"
+    },
+    {
+      "id": "9178191098",
+      "content": "php sandbox",
+      "project": "2177125892",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9181211954",
+      "content": "create copy of tracker-session-data.js",
+      "project": "2177125892",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9326489702",
+      "content": "Links",
+      "project": "2249524351",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9347764049",
+      "content": "take out big trash",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-08-05",
+      "status": "pending"
+    },
+    {
+      "id": "4323110901",
+      "content": "Clean the microwave",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-07-07",
+      "status": "pending"
+    },
+    {
+      "id": "4849305910",
+      "content": "Clean shopvac filter",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2026-01-10",
+      "status": "pending"
+    },
+    {
+      "id": "5208372407",
+      "content": "Engagement anniversary since 2021.",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-03-26",
+      "status": "pending"
+    },
+    {
+      "id": "4227480573",
+      "content": "Make Dr appointment",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-01-10",
+      "status": "pending"
+    },
+    {
+      "id": "4295027623",
+      "content": "Change Oil on Nissan",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2026-02-01",
+      "status": "pending"
+    },
+    {
+      "id": "4250436781",
+      "content": "Take out trash",
+      "project": "2248587540",
+      "priority": 3,
+      "dueDate": "2025-07-28",
+      "status": "pending"
+    },
+    {
+      "id": "5799803569",
+      "content": "Call car insurance and get windshield replace for my Truck",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "6446021274",
+      "content": "Buy Christmas presents",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446039774",
+      "content": "Isabella",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446039848",
+      "content": "Dad",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446039895",
+      "content": "Yadira",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446039959",
+      "content": "Brandon",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446039975",
+      "content": "Sophia",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446040003",
+      "content": "Haleigh",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446040139",
+      "content": "Sebastian",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-06-10",
+      "status": "pending"
+    },
+    {
+      "id": "6446040411",
+      "content": "Paola",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446040538",
+      "content": "Kylee",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446040635",
+      "content": "Daniel",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446040917",
+      "content": "Lisa",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446040991",
+      "content": "Fabian",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446137152",
+      "content": "Hayden",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446137273",
+      "content": "Jadre",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446137346",
+      "content": "Terra",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446137381",
+      "content": "Scott",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446137642",
+      "content": "Jim",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446137699",
+      "content": "Sharon",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-17",
+      "status": "pending"
+    },
+    {
+      "id": "6885020924",
+      "content": "Get mothers day gift",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-05-10",
+      "status": "pending"
+    },
+    {
+      "id": "7379528495",
+      "content": "Reinbursements",
+      "project": "2305616738",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349806118",
+      "content": "🔁 Plan meals for the week",
+      "project": "2338994121",
+      "priority": 1,
+      "dueDate": "2025-06-29",
+      "status": "pending"
+    },
+    {
+      "id": "8488811521",
+      "content": "Groom Cooper",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-07-19",
+      "status": "pending"
+    },
+    {
+      "id": "8537175527",
+      "content": "Call insurance pool enclosure",
+      "project": "2342544769",
+      "priority": 4,
+      "dueDate": "2025-01-27",
+      "status": "pending"
+    },
+    {
+      "id": "8798908581",
+      "content": "Buy Nissan filter",
+      "project": "2306316724",
+      "priority": 3,
+      "dueDate": "2026-01-14",
+      "status": "pending"
+    },
+    {
+      "id": "9326490435",
+      "content": "Work on the home page",
+      "project": "2249524351",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "4323111043",
+      "content": "Dust the bar",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-07-14",
+      "status": "pending"
+    },
+    {
+      "id": "5208374307",
+      "content": "Date anniversary since 2017. #8",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-07-03",
+      "status": "pending"
+    },
+    {
+      "id": "4795578810",
+      "content": "Kill Weeds from front yard",
+      "project": "2248587540",
+      "priority": 4,
+      "dueDate": "2025-07-17",
+      "status": "pending"
+    },
+    {
+      "id": "6446039496",
+      "content": "Wrap Christmas presents",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "6341555392",
+      "content": "Sebastian's Bday",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-09-27",
+      "status": "pending"
+    },
+    {
+      "id": "6487423867",
+      "content": "Go over yearly goals on December",
+      "project": "2248587540",
+      "priority": 3,
+      "dueDate": "2026-01-23",
+      "status": "pending"
+    },
+    {
+      "id": "7433397517",
+      "content": "Vacuum cars",
+      "project": "2304242800",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349806119",
+      "content": "🔁 Finalize grocery list",
+      "project": "2338994121",
+      "priority": 1,
+      "dueDate": "2025-07-20",
+      "status": "pending"
+    },
+    {
+      "id": "8349823106",
+      "content": "Pollo empanizado",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8491122050",
+      "content": "Get rid of aluminum",
+      "project": "2342544769",
+      "priority": 3,
+      "status": "overdue"
+    },
+    {
+      "id": "9256461872",
+      "content": "MAB-2371 Close Curated Exit Path: Exit Intent Modal",
+      "project": "2177125892",
+      "priority": 1,
+      "dueDate": "2025-06-18",
+      "status": "pending"
+    },
+    {
+      "id": "9263175186",
+      "content": "MAB-3423 Essential Supplies Test: Limit to 3 Categories - Custom Goals",
+      "project": "2177125892",
+      "priority": 1,
+      "dueDate": "2025-06-16",
+      "status": "pending"
+    },
+    {
+      "id": "4334336089",
+      "content": "Clean the kitchen",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-08-19",
+      "status": "pending"
+    },
+    {
+      "id": "4317111628",
+      "content": "Look into playing Tennis",
+      "project": "2248784858",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "6519426431",
+      "content": "Go over Year ahead every year",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-01-23",
+      "status": "pending"
+    },
+    {
+      "id": "6519432633",
+      "content": "Vacations. Destinations, cost budget. Start on January",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-05-17",
+      "status": "pending"
+    },
+    {
+      "id": "6519434641",
+      "content": "Isa vacations. Does isa spend christmas with us.",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2026-05-31",
+      "status": "pending"
+    },
+    {
+      "id": "6519436093",
+      "content": "Contact people who we would be staying with.",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2026-04-01",
+      "status": "pending"
+    },
+    {
+      "id": "8349806120",
+      "content": "🔁 Go grocery shopping",
+      "project": "2338994121",
+      "priority": 1,
+      "dueDate": "2025-08-03",
+      "status": "pending"
+    },
+    {
+      "id": "8349806123",
+      "content": "[Salsa baked chicken](https://www.allrecipes.com/recipe/16700/salsa-chicken/) (5 min prep, 40 cooking time)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9067663412",
+      "content": "make an appt with the new multi services",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2026-01-05",
+      "status": "pending"
+    },
+    {
+      "id": "4294965177",
+      "content": "Salsa classes. http://santorico.com/",
+      "project": "2248784858",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "4227480371",
+      "content": "Make feet appointment",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2026-01-10",
+      "status": "pending"
+    },
+    {
+      "id": "5028626356",
+      "content": "Organize upcoming Week",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-03-30",
+      "status": "pending"
+    },
+    {
+      "id": "6438804577",
+      "content": "add Haleigh's works schedule to my calendar",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-08-10",
+      "status": "pending"
+    },
+    {
+      "id": "6438807026",
+      "content": "plan upcoming weekend",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-08-03",
+      "status": "pending"
+    },
+    {
+      "id": "5208375783",
+      "content": "Wedding anniversary since 2022.",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-09-22",
+      "status": "pending"
+    },
+    {
+      "id": "6446134592",
+      "content": "Christmas Service",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "5405678980",
+      "content": "Read the bible",
+      "project": "2305712967",
+      "priority": 1,
+      "dueDate": "2025-07-28",
+      "status": "pending"
+    },
+    {
+      "id": "6550695621",
+      "content": "Set up appt for multiservices Taxes.",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2026-01-21",
+      "status": "pending"
+    },
+    {
+      "id": "7764579800",
+      "content": "Refill cats foods",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-07-18",
+      "status": "pending"
+    },
+    {
+      "id": "8349823105",
+      "content": "Albondigas",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8491112450",
+      "content": "Figure out sprinkler system",
+      "project": "2342544769",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9266455630",
+      "content": "MAB-3477 Dev - Show Dynamic Text",
+      "project": "2177125892",
+      "priority": 1,
+      "dueDate": "2025-06-18",
+      "status": "pending"
+    },
+    {
+      "id": "5087675324",
+      "content": "@personal Make dentist Appt",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-06-21",
+      "status": "pending"
+    },
+    {
+      "id": "6446135918",
+      "content": "Volunteer at Church for Christmas",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "4217140970",
+      "content": "Morning Be thankfull, make prayers and repent",
+      "project": "2305712967",
+      "priority": 1,
+      "dueDate": "2025-07-28",
+      "status": "pending"
+    },
+    {
+      "id": "6537593088",
+      "content": "Buy cat food purina pro plan. Adult salmon and rice.",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-08-28",
+      "status": "pending"
+    },
+    {
+      "id": "6885032685",
+      "content": "Fix lids of fence",
+      "project": "2338996737",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349806124",
+      "content": "[Broiled or grilled chicken with coconut and lime](https://cooking.nytimes.com/recipes/8080-broiled-or-grilled-chicken-with-coconut-and-lime) (20 min)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8728332711",
+      "content": "Fix Isa's closet",
+      "project": "2342544769",
+      "priority": 3,
+      "status": "overdue"
+    },
+    {
+      "id": "8728333410",
+      "content": "Buy part that broke from sliding closet.",
+      "project": "2342544769",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9278352623",
+      "content": "Clean Pool filter",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-08-02",
+      "status": "pending"
+    },
+    {
+      "id": "4334380620",
+      "content": "Wash & Vaccum my truck",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-06-28",
+      "status": "pending"
+    },
+    {
+      "id": "6446156295",
+      "content": "Open presents with Family",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "6581052198",
+      "content": "Bath cooper",
+      "project": "2248587540",
+      "priority": 1,
+      "dueDate": "2025-09-14",
+      "status": "pending"
+    },
+    {
+      "id": "6663859645",
+      "content": "Sober anniversary",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-11-25",
+      "status": "pending"
+    },
+    {
+      "id": "8349806125",
+      "content": "[Moroccan Chickpea Stew](https://www.tasteofhome.com/recipes/easy-moroccan-chickpea-stew/) (30 min)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8798267099",
+      "content": "Renew insurance policy Slide",
+      "project": "2342544769",
+      "priority": 4,
+      "dueDate": "2025-09-26",
+      "status": "pending"
+    },
+    {
+      "id": "4334380867",
+      "content": "clean the fridge",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2024-12-18",
+      "status": "pending"
+    },
+    {
+      "id": "5488883206",
+      "content": "Look into Baptism for Isabella",
+      "project": "940522422",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "6515701237",
+      "content": "Remove Christmas Decorations",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2026-01-11",
+      "status": "pending"
+    },
+    {
+      "id": "8349806126",
+      "content": "[Baked salmon](https://www.gimmesomeoven.com/baked-salmon-recipe/) (15 min)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8723611975",
+      "content": "Paint/wrap fascia",
+      "project": "2338996737",
+      "priority": 4,
+      "dueDate": "2025-01-26",
+      "status": "pending"
+    },
+    {
+      "id": "5028618993",
+      "content": "Clean wyze vacuum filter",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-06-21",
+      "status": "pending"
+    },
+    {
+      "id": "6501354508",
+      "content": "The gathering",
+      "project": "2305712967",
+      "priority": 1,
+      "dueDate": "2025-08-22",
+      "status": "pending"
+    },
+    {
+      "id": "6515705855",
+      "content": "Decorate",
+      "project": "2304240344",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "6446020929",
+      "content": "Buy Christmas Three",
+      "project": "2304240344",
+      "priority": 1,
+      "dueDate": "2025-12-14",
+      "status": "pending"
+    },
+    {
+      "id": "6548551583",
+      "content": "Call Isabella",
+      "project": "940522422",
+      "priority": 1,
+      "dueDate": "2025-07-30",
+      "status": "pending"
+    },
+    {
+      "id": "8349806127",
+      "content": "[Quick turkey chili](https://www.foodnetwork.com/recipes/food-network-kitchen/quick-turkey-chili-3362762) (35 min)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "5079343782",
+      "content": "Replace litter",
+      "project": "2245504994",
+      "priority": 1,
+      "dueDate": "2025-07-20",
+      "status": "pending"
+    },
+    {
+      "id": "8723612777",
+      "content": "Cut tree branches",
+      "project": "2338996737",
+      "priority": 4,
+      "dueDate": "2025-01-31",
+      "status": "pending"
+    },
+    {
+      "id": "8349823103",
+      "content": "Caldo de pollo",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8701680404",
+      "content": "collect rent $2025",
+      "project": "2338996737",
+      "priority": 1,
+      "dueDate": "2025-08-25",
+      "status": "pending"
+    },
+    {
+      "id": "6534139714",
+      "content": "CS Lewis meer Christianity",
+      "project": "2305712967",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823107",
+      "content": "Tostadas",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "6534342499",
+      "content": "Bible study wife and me",
+      "project": "2305712967",
+      "priority": 1,
+      "dueDate": "2025-05-27",
+      "status": "pending"
+    },
+    {
+      "id": "8349823108",
+      "content": "Mexican picadillo.",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8714502688",
+      "content": "Chilaquiles",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8714503422",
+      "content": "Thanksgiving Turkey",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823109",
+      "content": "Ingredients",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823135",
+      "content": "Sauce Broth",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823136",
+      "content": "8 roma tomatoes",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823142",
+      "content": "1/4 of an onion",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823143",
+      "content": "2 garlic cloves",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823150",
+      "content": "4 cups of water",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823151",
+      "content": "1 can tomato sauce",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823155",
+      "content": "1 tbsp butter",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823157",
+      "content": "1 handful of fresh cilantro",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823161",
+      "content": "2 tbsp chicke base",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823164",
+      "content": "Meatballs",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823168",
+      "content": "1/2 tsp pepper",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823173",
+      "content": "1tsp salt",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823177",
+      "content": "1 egg",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823180",
+      "content": "1 cup bread crumbs (when I make homemade bread and don’t eat all of it, I process it in the blender/food processor and then put the crumbs in a freezer bag in the freezer for recipes like this!)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823182",
+      "content": "4 chopped Roma tomatoes (or any tomato…probably 2 large or 4 small tomatoes)",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823187",
+      "content": "1/3 cup chopped onion",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "8349823191",
+      "content": "2 lbs ground beef",
+      "project": "2338994121",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9330356420",
+      "content": "MAB-3696 Noibu Issue #3358:null is not an object (evaluating this.overlay.remove) - Double click on exit intent modal?",
+      "project": "2177125892",
+      "priority": 1,
+      "dueDate": "2025-07-07",
+      "status": "pending"
+    },
+    {
+      "id": "8617373251",
+      "content": "Setup Security Cameras",
+      "project": "940522421",
+      "priority": 3,
+      "dueDate": "2024-11-24",
+      "status": "pending"
+    },
+    {
+      "id": "8735183366",
+      "content": "Kill ants house #",
+      "project": "940522421",
+      "priority": 4,
+      "dueDate": "2025-07-14",
+      "status": "pending"
+    },
+    {
+      "id": "9009833796",
+      "content": "SEtup progressive car insurance",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-10",
+      "status": "pending"
+    },
+    {
+      "id": "9198215229",
+      "content": "Cleanup yard enclosure",
+      "project": "940522421",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9198738831",
+      "content": "Fix ligth fixture on roof",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-12",
+      "status": "pending"
+    },
+    {
+      "id": "9198739395",
+      "content": "Clean up alumimunm",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-12",
+      "status": "pending"
+    },
+    {
+      "id": "9198740550",
+      "content": "Clean up cardboard",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-10",
+      "status": "pending"
+    },
+    {
+      "id": "9199316261",
+      "content": "Fix garage door",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-06-21",
+      "status": "pending"
+    },
+    {
+      "id": "9298049134",
+      "content": "Add rack to pantry",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-06-27",
+      "status": "pending"
+    },
+    {
+      "id": "9329588845",
+      "content": "Buy sink soap dispenser",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-08",
+      "status": "pending"
+    },
+    {
+      "id": "9329589579",
+      "content": "Get Isa's school stuff transcripts",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-08",
+      "status": "pending"
+    },
+    {
+      "id": "9344867859",
+      "content": "Sign up for mentor discovery",
+      "project": "940522421",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9347753274",
+      "content": "Change donation from Crew",
+      "project": "940522421",
+      "priority": 1,
+      "status": "overdue"
+    },
+    {
+      "id": "9351122011",
+      "content": "Go to marriage workshop",
+      "project": "940522421",
+      "priority": 1,
+      "dueDate": "2025-07-15",
+      "status": "pending"
+    }
+  ],
+  "analysis": {
+    "projects": {
+      "940522421": 16,
+      "940522422": 24,
+      "2177125892": 7,
+      "2243697557": 1,
+      "2245504994": 15,
+      "2248587540": 22,
+      "2248784858": 3,
+      "2249524351": 2,
+      "2304240344": 26,
+      "2304242800": 1,
+      "2305616639": 1,
+      "2305616738": 2,
+      "2305712967": 6,
+      "2306316724": 2,
+      "2338994121": 41,
+      "2338996737": 4,
+      "2342544769": 9
+    },
+    "priorities": {
+      "1": 165,
+      "3": 9,
+      "4": 8
+    },
+    "overdueByProject": {
+      "940522421": 3,
+      "940522422": 4,
+      "2177125892": 3,
+      "2243697557": 1,
+      "2248784858": 3,
+      "2249524351": 2,
+      "2304240344": 1,
+      "2304242800": 1,
+      "2305616738": 2,
+      "2305712967": 1,
+      "2306316724": 1,
+      "2338994121": 37,
+      "2338996737": 1,
+      "2342544769": 6
+    },
+    "recurrentTasks": [
+      "🔁 Clean the fridge – take stock of what you still have & throw out anything that’s gone bad during the week",
+      "🔁 Plan meals for the week",
+      "🔁 Finalize grocery list",
+      "🔁 Go grocery shopping"
+    ],
+    "quickWins": [
+      "Wipe the trashcan",
+      "Go over Mail",
+      "CAll my friends and family.",
+      "Clean up mold on AC",
+      "Test Mold",
+      "Commands",
+      "Clean House AC filters",
+      "Clean kitchen cabinets",
+      "Dust ceilings and blinds",
+      "Mow the lawn",
+      "Clean baseboards and doors",
+      "Stretch for 5 -10 mins",
+      "Renew car registration",
+      "Cut back yard.",
+      "Start paver project",
+      "Fix playstation",
+      "Look into fun activities",
+      "Get 5g water jugs from walmart",
+      "Valentines day",
+      "Service Church",
+      "Birthdays",
+      "Yadira",
+      "Haleigh",
+      "Isabella",
+      "Brandon",
+      "Sophia Pina",
+      "Paola Pina",
+      "Sebastians bday",
+      "Kylees bday",
+      "Mother in law & Zach's bday",
+      "Hayden's bday",
+      "Urls",
+      "Investigate all the endpoints",
+      "Enfrijoladas",
+      "Ingredients",
+      "Ham or egg",
+      "Beans & chipotle",
+      "pool enclosure quotes",
+      "php sandbox",
+      "create copy of tracker-session-data.js",
+      "Links",
+      "take out big trash",
+      "Clean the microwave",
+      "Clean shopvac filter",
+      "Engagement anniversary since 2021.",
+      "Make Dr appointment",
+      "Change Oil on Nissan",
+      "Take out trash",
+      "Buy Christmas presents",
+      "Isabella",
+      "Dad",
+      "Yadira",
+      "Brandon",
+      "Sophia",
+      "Haleigh",
+      "Sebastian",
+      "Paola",
+      "Kylee",
+      "Daniel",
+      "Lisa",
+      "Fabian",
+      "Hayden",
+      "Jadre",
+      "Terra",
+      "Scott",
+      "Jim",
+      "Sharon",
+      "Get mothers day gift",
+      "Reinbursements",
+      "🔁 Plan meals for the week",
+      "Groom Cooper",
+      "Call insurance pool enclosure",
+      "Buy Nissan filter",
+      "Work on the home page",
+      "Dust the bar",
+      "Date anniversary since 2017. #8",
+      "Kill Weeds from front yard",
+      "Wrap Christmas presents",
+      "Sebastian's Bday",
+      "Go over yearly goals on December",
+      "Vacuum cars",
+      "🔁 Finalize grocery list",
+      "Pollo empanizado",
+      "Get rid of aluminum",
+      "Clean the kitchen",
+      "Look into playing Tennis",
+      "Go over Year ahead every year",
+      "Isa vacations. Does isa spend christmas with us.",
+      "Contact people who we would be staying with.",
+      "🔁 Go grocery shopping",
+      "make an appt with the new multi services",
+      "Salsa classes. http://santorico.com/",
+      "Make feet appointment",
+      "Organize upcoming Week",
+      "add Haleigh's works schedule to my calendar",
+      "plan upcoming weekend",
+      "Wedding anniversary since 2022.",
+      "Christmas Service",
+      "Read the bible",
+      "Set up appt for multiservices Taxes.",
+      "Refill cats foods",
+      "Albondigas",
+      "Figure out sprinkler system",
+      "MAB-3477 Dev - Show Dynamic Text",
+      "@personal Make dentist Appt",
+      "Volunteer at Church for Christmas",
+      "Morning Be thankfull, make prayers and repent",
+      "Fix lids of fence",
+      "Fix Isa's closet",
+      "Buy part that broke from sliding closet.",
+      "Clean Pool filter",
+      "Wash & Vaccum my truck",
+      "Open presents with Family",
+      "Bath cooper",
+      "Sober anniversary",
+      "Renew insurance policy Slide",
+      "clean the fridge",
+      "Look into Baptism for Isabella",
+      "Remove Christmas Decorations",
+      "Paint/wrap fascia",
+      "Clean wyze vacuum filter",
+      "The gathering",
+      "Decorate",
+      "Buy Christmas Three",
+      "Call Isabella",
+      "Replace litter",
+      "Cut tree branches",
+      "Caldo de pollo",
+      "collect rent $2025",
+      "CS Lewis meer Christianity",
+      "Tostadas",
+      "Bible study wife and me",
+      "Mexican picadillo.",
+      "Chilaquiles",
+      "Thanksgiving Turkey",
+      "Ingredients",
+      "Sauce Broth",
+      "8 roma tomatoes",
+      "1/4 of an onion",
+      "2 garlic cloves",
+      "4 cups of water",
+      "1 can tomato sauce",
+      "1 tbsp butter",
+      "1 handful of fresh cilantro",
+      "2 tbsp chicke base",
+      "Meatballs",
+      "1/2 tsp pepper",
+      "1tsp salt",
+      "1 egg",
+      "1/3 cup chopped onion",
+      "2 lbs ground beef",
+      "Setup Security Cameras",
+      "Kill ants house #",
+      "SEtup progressive car insurance",
+      "Cleanup yard enclosure",
+      "Fix ligth fixture on roof",
+      "Clean up alumimunm",
+      "Clean up cardboard",
+      "Fix garage door",
+      "Add rack to pantry",
+      "Buy sink soap dispenser",
+      "Get Isa's school stuff transcripts",
+      "Sign up for mentor discovery",
+      "Change donation from Crew",
+      "Go to marriage workshop"
+    ],
+    "needsResearch": [
+      "Setup Security Cameras",
+      "SEtup progressive car insurance"
+    ]
+  },
+  "progress": {
+    "tasksCompletedToday": 0,
+    "tasksCompletedThisWeek": 0,
+    "overdueReduction": 0,
+    "streakDays": 0
+  }
+}
